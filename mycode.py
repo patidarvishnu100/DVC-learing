@@ -2,7 +2,7 @@ import pandas as pd
 import os
 
 
-data = {"name": ["yatharv", "vishnu", "aarzoo"], "age": [2, 32, 31], "city": ["pune", "mumbai", "delhi"]}
+data = {"name": ["yatharv", "vishnu", "aarzoo"], "age": [2, 32, 31], "city": ["pune", "mumbai", "delhi"], "country": ["india", "india", "india"]}
 df = pd.DataFrame(data)
 
 data_directory = "data"
